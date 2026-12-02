@@ -85,9 +85,14 @@ button {
 .wrap {
   max-width: var(--container);
   margin: 0 auto;
-  /* padding: 28px 28px; */
+  padding: 0 28px;
   position: relative;
   z-index: 2;
+}
+@media (max-width: 600px) {
+  .wrap {
+    padding: 0 18px;
+  }
 }
 
 /* ==========================================================================
