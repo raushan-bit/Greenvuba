@@ -1081,6 +1081,37 @@ section.tight {
 .gallery-tile:hover img {
   transform: scale(1.02);
 }
+/* Existing vs Proposed appearance comparison */
+.compare-appearance {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin: 24px auto 0;
+  max-width: 760px;
+}
+.compare-appearance-item {
+  margin: 0;
+}
+.compare-appearance-item img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 10px;
+}
+.compare-appearance-item figcaption {
+  margin-top: 12px;
+  text-align: center;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+@media (max-width: 700px) {
+  .compare-appearance {
+    grid-template-columns: 1fr;
+  }
+}
 @media (max-width: 900px) {
   .gallery-tile {
     height: 190px;
