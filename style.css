@@ -207,6 +207,7 @@ section.tight {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 40px;
   height: 92px;
 }
 .brand {
@@ -248,7 +249,7 @@ section.tight {
 
 .main-nav ul {
   display: flex;
-  gap: 4px;
+  gap: 12px;
   align-items: center;
 }
 .main-nav a {
@@ -476,6 +477,10 @@ section.tight {
   width: 180px;
   height: auto;
   display: block;
+  flex-shrink: 0;
+}
+.site-header .brand {
+  flex-shrink: 0;
 }
 .page-hero-techno {
   position: relative;
@@ -667,7 +672,6 @@ section.tight {
 .stat-inline .lbl {
   margin-top: 6px;
   font-size: 13.5px;
-  color: rgba(255, 255, 255, 0.6);
 }
 .yt-label {
   display: flex;
@@ -1498,7 +1502,7 @@ section.tight {
   .site-header.open .main-nav {
     display: block;
     position: absolute;
-    top: 78px;
+    top: 92px;
     left: 0;
     right: 0;
     background: var(--paper);
@@ -1526,6 +1530,10 @@ section.tight {
   }
   .yt-grid{
     display: contents;
+  }
+  .footer-bottom {
+    justify-content: center;
+    text-align: center;
   }
 }
 
@@ -1724,12 +1732,12 @@ section.tight {
   background: var(--pine-deep);
   color: #fff;
   border-radius: 12px;
-  padding: 60px 40px;
+  padding: 50px 40px;
 }
 .audience-item-dark {
   display: flex;
   gap: 14px;
-  margin-bottom: 26px;
+  margin-bottom: 16px;
 }
 .audience-item-dark:last-child {
   margin-bottom: 0;
